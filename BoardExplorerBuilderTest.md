@@ -14,7 +14,7 @@ class MyBoardExplorerTest extends AbstractBoardExplorerBuilderTest<MyMoveGenerat
 	protected BoardExplorerBuilder<MyMoveGenerator> getBuilder() {
 		return MyExplorerBuilder() {};
 	}
-	protected Board<Move> toBoard(String fen) {
+	protected MyMoveGenerator toBoard(String fen) {
 		return FENUtils.from(fen);
 	}
 }
