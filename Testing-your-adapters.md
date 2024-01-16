@@ -15,3 +15,4 @@ Do not forget to respect JUnit test class naming conventions in order to have yo
 
 Here are the detailed test class documentation:
 - [AbstractBoardExplorerBuilderTest](AbstractBoardExplorerBuilderTest)
+- [AbstractMoveDataTest](AbstractMoveDataTest)
