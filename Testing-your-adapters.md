@@ -14,4 +14,4 @@ Then, subclass the provided classes and implement their abstract methods.
 Do not forget to respect JUnit test class naming conventions in order to have your test class executed.
 
 Here are the detailed test class documentation:
-- [BoardExplorerBuilderTest](../BoardExplorerBuilderTest)
+- [BoardExplorerBuilderTest](BoardExplorerBuilderTest)
