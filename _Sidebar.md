@@ -1,1 +1,1 @@
-[Introduction](wiki)
+[Introduction](.)
