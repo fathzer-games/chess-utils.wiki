@@ -1,1 +1,7 @@
-[Introduction](.)
+- [Introduction](.)
+- A priori move sorter
+- Evaluation functions
+  - Naive evaluation
+  - Simplified evaluation
+- Remaining move count oracle
+- [Testing your code](https://github.com/fathzer-games/chess-utils/wiki/Testing-your-adapters)
