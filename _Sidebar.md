@@ -5,4 +5,5 @@
   - Simplified evaluation
   - Implementing your own evaluation function
 - Remaining move count oracle
+- Finally, creating your Bot
 - [Testing your code](https://github.com/fathzer-games/chess-utils/wiki/Testing-your-adapters)
