@@ -1,7 +1,7 @@
 This library contains abstract JUnit5 test classes.
 
 To be able to use them, you should first add JUnit 5 dependency to your project's pom.xml.  
-```
+```xml
 <dependency>
  <groupId>org.junit.jupiter</groupId>
   <artifactId>junit-jupiter</artifactId>
