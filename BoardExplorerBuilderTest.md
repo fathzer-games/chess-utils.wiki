@@ -6,7 +6,7 @@ You first have to implement a method, that probably will be reused in other test
 Let say this method is *FENUtils#from(String)*.
 
 The following code will allow you to test your MyExplorerBuilder class:  
-```
+```java
 import com.fathzer.chess.utils.test.AbstractBoardExplorerBuilderTest;
 
 class MyBoardExplorerTest extends AbstractBoardExplorerBuilderTest<MyMoveGenerator> {
