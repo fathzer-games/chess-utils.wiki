@@ -1,5 +1,5 @@
 - [Introduction](.)
-- An priori move sorter
+- An *a priori* move sorter
 - Evaluation functions
   - Naive evaluation
   - Simplified evaluation
