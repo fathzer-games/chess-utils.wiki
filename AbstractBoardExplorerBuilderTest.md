@@ -1,4 +1,4 @@
-Once you have implemented a BoardExplorerBuilder, this class allow you to test it a very few lines of codes.
+Once you have implemented a BoardExplorerBuilder, this class allows you to test it with a very few lines of codes.
 
 Let say your BoardExplorerBuilder is named *MyExplorerBuilder*, and your MoveGenerator is named *MyMoveGenerator*.
 
