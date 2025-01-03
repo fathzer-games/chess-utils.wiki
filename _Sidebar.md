@@ -1,9 +1,19 @@
 - [Introduction](.)
-- An *a priori* move sorter
+- [General concepts](https://github.com/fathzer-games/chess-utils/wiki/General-concepts)
+    - Identifying pieces
+    - Identifying cells
+    - Glue interfaces
+      - Board explorer
+      - Move data
 - Evaluation functions
-  - Naive evaluation
-  - Simplified evaluation
-  - [Implementing your own evaluation function]()
+  - [Predefined evaluation functions](https://github.com/fathzer-games/chess-utils/wiki/Evaluation-functions)
+    - Naive evaluator
+    - Simplified evaluator
+    - PeSTO evaluator
+  - [Implementing your own evaluation function](https://github.com/fathzer-games/chess-utils/wiki/Implementing-your-own-evaluation-function)
+    - Abstract chess evaluator
+    - Piece square tables
+- An *a priori* move sorter
 - Remaining move count oracle
 - Finally, creating your Bot
 - [Testing your code](https://github.com/fathzer-games/chess-utils/wiki/Testing-your-adapters)
