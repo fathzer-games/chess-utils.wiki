@@ -16,4 +16,8 @@
 - An *a priori* move sorter
 - Remaining move count oracle
 - Finally, creating your Bot
-- [Testing your code](https://github.com/fathzer-games/chess-utils/wiki/Testing-your-adapters)
+- Miscellaneous functionalities
+  - [Testing your code](https://github.com/fathzer-games/chess-utils/wiki/Testing-your-adapters)
+    - [Testing your `Board Explorer`](https://github.com/fathzer-games/chess-utils/wiki/AbstractBoardExplorerBuilderTest)
+    - [Testing your `Move data`](https://github.com/fathzer-games/chess-utils/wiki/AbstractMoveDataTest)
+  - [Getting the standard Algebraic notation of a move](https://github.com/fathzer-games/chess-utils/wiki/SAN-Converter)
